@@ -1,0 +1,23 @@
+[package]
+name = "cpp_demangle-fuzz-mayhem"
+version = "0.0.1"
+authors = ["Automatically generated"]
+publish = false
+edition = "2018"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+cpp_demangle = { path = "../.." }
+
+[dependencies.libfuzzer-sys]
+version = "0.4"
+
+# Prevent this from interfering with workspaces
+[workspace]
+members = ["."]
+
+[[bin]]
+name = "parse_and_stringify"
+path = "fuzz_targets/parse_and_stringify.rs"

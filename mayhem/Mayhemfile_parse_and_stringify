@@ -1,0 +1,6 @@
+project: savantenvs/cpp_demangle
+target: parse-and-stringify
+
+cmds:
+  - cmd: /mayhem/parse_and_stringify
+    libfuzzer: true
